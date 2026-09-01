@@ -1,4 +1,3 @@
-I'll load the file and provide an overview of this project.Now let me gather broader evidence about this repository:## What this is
 A test automation suite for the OrangeHRM HR management system using Playwright and TypeScript. It combines UI browser testing with API verification against the public OrangeHRM demo site, structured with a Page Object Model (POM) to keep tests maintainable and reusable.
 
 ### Stack
